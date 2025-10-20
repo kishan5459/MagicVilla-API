@@ -1,4 +1,4 @@
-# MagicVilla web API
+# MagicVilla API
 
 ## Description
 
