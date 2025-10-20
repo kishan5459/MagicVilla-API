@@ -6,7 +6,6 @@ This project is an basic API for managing villas in a tourist resort.
 
 ## Technologies used
 
-- Docker
 - C#
 - ASP.NET Core Open API
 - AutoMapper: For object-object mapping.
